@@ -9,5 +9,6 @@ module.exports = defineConfig({
     },
     viewportWidth: 1400,
     viewportHeigth: 1400,
+    baseUrl: "https://demoqa.com",
   },
 });
